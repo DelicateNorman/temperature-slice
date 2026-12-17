@@ -1,0 +1,10 @@
+Test direct momentum curl and recovery of the multiplier
+9 direct momentum/curl tests and 3 rational eliminations
+
+Check the leading modes by integer convolution
+500 supports including controls: {'vertical': 6, 'distinct': 429, 'tied': 35, 'stripe': 30}
+
+Test the first derivative ambiguity and sampling controls
+first derivative agrees, second derivative difference = -gamma*nu
+cubic remainder = h; two-endpoint and scaling controls detected
+1600 exact block count comparisons
